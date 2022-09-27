@@ -4,6 +4,8 @@ Since this fork is online focused adhoc multiplayer online system many function 
 
 latency is so dynamic its depends on alot of environment behind the user device and the network infrastructure used so experience may vary.
 
+You did not need any vpn software to just passing adhoc data over internet, all of the hardwork is transported to the big machine!
+
 See Official News on 
 https://t.me/amultiosworld
 
